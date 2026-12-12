@@ -1,0 +1,193 @@
+/* general styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+}
+
+/* body styles */
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.layout {
+  width: 50%;
+  margin: 0 auto;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.skillslayout {
+  width: 20%;
+  margin: 0 auto;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: #9a6014;
+  border-radius: 10px;
+  margin-inline: 10px;
+  float: left;
+}
+
+/* header styles */
+.header {
+  height: 25%;
+  background-color: #9a6014;
+  text-align: center;
+}
+
+.link {
+  display: inline-block;
+  margin: 10px;
+  border: 2px solid #ece1e1;
+  padding: 10px 20px;
+  background-color: #a08867;
+  border-radius: 10px;
+}
+
+
+/* AboutME styles */
+.AboutMe {
+  margin: 0 auto;
+  background-color: #c8a36b;
+  color: #ece1e1;
+}
+
+
+.profile-info {
+  width: 70%;
+  float: left;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.profile-pic {
+  width:20%;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  float: left;
+}
+
+.github-btn {
+  background-color: #9a6014;
+  color: #ece1e1;
+  border: 2px solid #ece1e1;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Skills styles */
+.MySkills {
+  height: 25%;
+  background-color: #0d0b08;
+  color: #ece1e1;
+}
+
+/*.HTML {
+  width: 10%;
+  height: 20px;
+  background-color: #9a6014;
+  border-radius: 10px;
+  margin-inline: 10px;
+  display: inline-block;
+}
+.CSS {
+  width: 10%;
+  height: 20px;
+  background-color: #9a6014;
+  border-radius: 10px;
+  margin-inline: 10px;
+  display: inline-block;
+}
+.JavaScript {
+  width: 10%;
+  height: 20px;
+  background-color: #9a6014;
+  border-radius: 10px;
+  margin-inline: 10px;
+  display: inline-block;
+}
+.React {
+  width: 10%;
+  height: 20px;
+  background-color: #9a6014;
+  border-radius: 10px;
+  margin-inline: 10px;
+  display: inline-block;
+}
+
+/* Experience styles */
+.MyExperience {
+  margin: 0 auto;
+  color: #0d0b08;
+  border-radius: 20px;
+  background-color: #f8fafc;   
+  border: 1px solid #eef2f7;  
+  border-left: 4px solid #0b63ad;  
+  border-radius: 12px;  
+  margin-bottom: 20px;
+}
+
+.experience-image {
+  width: 80px;
+  height: 70px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  float: left;
+}
+
+.experience-item {
+  margin-bottom: 20px;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+
+.job {
+  border: 2px solid #ece1e1;
+  background-color: #b26706;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  border-left: 10px solid #100d09;
+}
+
+/* Contact styles */
+
+.ContactMe {
+  width: 50%;
+  margin: 0 auto;
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #0d0b08;
+  color: #ece1e1;
+  border-radius: 20px;
+}
+
+.btn {
+  background-color: #9a6014;
+  color: #ece1e1;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.footer {
+  height: 50px;
+  background-color: #9a6014;
+  color: #ece1e1;
+  text-align: center;
+}
+
+.clearfix {
+  clear: both;
+}
